@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livestock Farming - Online Order</title>
+    <link rel="stylesheet" href="../css/online order.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="home.html"><img src="../image/unnamed.png" alt="Livestock Farming Logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="our service.html">Our Service</a></li>
+                <li><a href="online order.html">Online Order</a></li>
+                <li><a href="contact us.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="order">
+            <h1>Online Order</h1>
+            <p class="order-intro">Place your order for healthy, well-cared-for small animals. Browse our selection, upload reference photos, and we'll help you find the perfect match!</p>
+            
+            <div class="order-container">
+                <div class="order-form-section">
+                    <h2>Order Details</h2>
+                    <form id="order-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="animal-type">Animal Type:</label>
+                                <select id="animal-type" name="animal-type" required>
+                                    <option value="">Select Animal Type</option>
+                                    <option value="rabbit">Rabbit</option>
+                                    <option value="guinea-pig">Guinea Pig</option>
+                                    <option value="chicken">Chicken</option>
+                                    <option value="duck">Duck</option>
+                                    <option value="quail">Quail</option>
+                                    <option value="goat">Goat</option>
+                                    <option value="other">Other (Specify in comments)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="breed">Breed Preference:</label>
+                                <input type="text" id="breed" name="breed" placeholder="e.g., Holland Lop, Silkie">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="quantity">Quantity:</label>
+                                <input type="number" id="quantity" name="quantity" min="1" max="20" value="1" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="age-preference">Age Preference:</label>
+                                <select id="age-preference" name="age-preference">
+                                    <option value="">Any Age</option>
+                                    <option value="young">Young (Under 6 months)</option>
+                                    <option value="adult">Adult (6 months - 2 years)</option>
+                                    <option value="mature">Mature (2+ years)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="purpose">Primary Purpose:</label>
+                            <select id="purpose" name="purpose" required>
+                                <option value="">Select Purpose</option>
+                                <option value="pet">Pet/Companion</option>
+                                <option value="breeding">Breeding</option>
+                                <option value="eggs">Egg Production</option>
+                                <option value="meat">Meat Production</option>
+                                <option value="show">Show/Exhibition</option>
+                                <option value="other-purpose">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="delivery-date">Preferred Delivery Date:</label>
+                            <input type="date" id="delivery-date" name="delivery-date" min="">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="delivery-address">Delivery Address:</label>
+                            <textarea id="delivery-address" name="delivery-address" placeholder="Full address for delivery" required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="photo-upload">Upload Reference Photos:</label>
+                            <div class="upload-area" id="upload-area">
+                                <div class="upload-placeholder">
+                                    <span class="upload-icon">📁</span>
+                                    <p>Click to upload or drag and drop</p>
+                                    <p class="upload-hint">PNG, JPG, GIF up to 5MB each</p>
+                                </div>
+                                <input type="file" id="photo-upload" name="photo" accept="image/*" multiple>
+                            </div>
+                            <div id="photo-preview" class="photo-preview"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="special-requirements">Special Requirements:</label>
+                            <textarea id="special-requirements" name="special-requirements" placeholder="Any specific colors, markings, or special needs..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="comments">Additional Comments:</label>
+                            <textarea id="comments" name="comments" placeholder="Any other information that might help us find your perfect animal..."></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">I agree to the <a href="../docs/terms.html" target="_blank">Terms of Service</a> and understand that a deposit may be required for certain orders.</label>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="button" class="clear-btn" id="clear-form">Clear Form</button>
+                            <button type="submit" class="submit-btn">Submit Order</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="order-info-section">
+                    <h2>Ordering Information</h2>
+                    
+                    <div class="info-card">
+                        <h3>🔄 Order Process</h3>
+                        <ol class="process-steps">
+                            <li>Submit your order form</li>
+                            <li>We'll contact you within 24 hours</li>
+                            <li>Confirm availability and details</li>
+                            <li>Arrange delivery/pickup</li>
+                            <li>Receive your healthy animals!</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>💰 Pricing Guide</h3>
+                        <div class="pricing-list">
+                            <div class="price-item">
+                                <span class="animal-name">Rabbits</span>
+                                <span class="animal-price">$25 - $75</span>
+                            </div>
+                            <div class="price-item">
+                                <span class="animal-name">Guinea Pigs</span>
+                                <span class="animal-price">$20 - $50</span>
+                            </div>
+                            <div class="price-item">
+                                <span class="animal-name">Chickens</span>
+                                <span class="animal-price">$15 - $40</span>
+                            </div>
+                            <div class="price-item">
+                                <span class="animal-name">Ducks</span>
+                                <span class="animal-price">$25 - $60</span>
+                            </div>
+                            <div class="price-item">
+                                <span class="animal-name">Quails</span>
+                                <span class="animal-price">$8 - $20</span>
+                            </div>
+                            <div class="price-item">
+                                <span class="animal-name">Goats</span>
+                                <span class="animal-price">$150 - $400</span>
+                            </div>
+                        </div>
+                        <p class="price-note">* Prices vary by breed, age, and availability</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>🚚 Delivery Options</h3>
+                        <ul class="delivery-options">
+                            <li><strong>Local Delivery:</strong> Within 50 miles - $25</li>
+                            <li><strong>Extended Delivery:</strong> 50-100 miles - $50</li>
+                            <li><strong>Farm Pickup:</strong> Free - By appointment</li>
+                            <li><strong>Shipping:</strong> Available for certain animals - Quote provided</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>📞 Need Help?</h3>
+                        <p>Our animal specialists are here to help you choose the right animals for your needs.</p>
+                        <div class="contact-info">
+                            <p>📞 <strong>Order Hotline:</strong> +250795868809</p>
+                            <p>✉️ <strong>Email:</strong> byiringiroobed71@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="animal-showcase">
+                <h2>Popular Animals</h2>
+                <div class="showcase-grid">
+                    <div class="showcase-item">
+                        <img src="../image/download (9).jfif" alt="Rabbits">
+                        <h3>Rabbits</h3>
+                        <p>Perfect for pets, breeding, or show. Various breeds available.</p>
+                    </div>
+                    <div class="showcase-item">
+                        <img src="../image/download (10).jfif" alt="Guinea Pigs">
+                        <h3>Guinea Pigs</h3>
+                        <p>Friendly companions with minimal space requirements.</p>
+                    </div>
+                    <div class="showcase-item">
+                        <img src="../image/images.jfif" alt="Chickens">
+                        <h3>Chickens</h3>
+                        <p>Egg layers and meat birds. Great for backyard flocks.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Livestock Farming. All rights reserved. | <a href="../docs/terms.html">Order Terms</a> | <a href="../docs/privacy.html">Privacy Policy</a></p>
+    </footer>
+    <script src="../javascript/online order.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!-- Save this as upload-area-bg.svg and convert to JPG -->
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#f8fff8"/>
+            <stop offset="100%" stop-color="#e8f5e8"/>
+        </linearGradient>
+        <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+            <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(76, 175, 80, 0.1)" stroke-width="1"/>
+        </pattern>
+    </defs>
+    <rect width="400" height="200" fill="url(#bgGradient)"/>
+    <rect width="400" height="200" fill="url(#grid)"/>
+    <circle cx="80" cy="60" r="8" fill="rgba(76, 175, 80, 0.2)"/>
+    <circle cx="320" cy="140" r="12" fill="rgba(76, 175, 80, 0.15)"/>
+    <circle cx="200" cy="100" r="6" fill="rgba(76, 175, 80, 0.25)"/>
+</svg>
